@@ -1,0 +1,42 @@
+
+
+body{
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+
+header{
+    font-family: "Edu VIC WA NT Hand", cursive;
+}
+
+#dealer-cards img {
+    width: 100px;
+    height: 175px;
+    margin: 1px;
+}
+
+#your-cards img {
+    width: 100px;
+    height: 175px;
+    margin: 1px;
+}
+
+#hit-btn {
+    background-color: #4CAF50;
+    color: white;
+    height: 50px;
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#stay-btn {
+    background-color: #f44336;
+    color: white;
+    height: 50px;
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
